@@ -63,7 +63,7 @@
     "zone.js": "~0.10.2"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~0.900.1",
+    "@angular-devkit/build-angular": "~22.3.2",
     "@angular-devkit/build-ng-packagr": "~0.900.1",
     "@angular/cli": "~9.0.1",
     "@angular/compiler-cli": "~9.0.0",
@@ -81,7 +81,7 @@
     "karma-coverage-istanbul-reporter": "~2.1.1",
     "karma-jasmine": "~3.1.1",
     "karma-jasmine-html-reporter": "^1.5.2",
-    "ng-packagr": "^9.0.0",
+    "ng-packagr": "^22.3.0",
     "protractor": "~5.4.3",
     "rimraf": "^3.0.2",
     "ts-loader": "^6.2.1",
